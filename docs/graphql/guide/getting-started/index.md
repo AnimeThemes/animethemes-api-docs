@@ -30,7 +30,6 @@ curl -X POST
 
 The AnimeThemes API specifies a custom `nodes` wrap for top-level members that use pagination.
 
-The following query
 ```graphql
 query {
     animeConnection {
@@ -42,14 +41,16 @@ query {
     }
 }
 ```
-will return the JSON:
+
+::: details
+The query above will return the following JSON:
 ```json
 {
     "data": {
         "animeConnection": {
             "nodes": [
                 {
-                    "title" {
+                    "title": {
                         "romaji": ".hack//Liminality"
                     }
                 },
@@ -59,3 +60,4 @@ will return the JSON:
     }
 }
 ```
+:::

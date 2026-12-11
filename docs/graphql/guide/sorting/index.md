@@ -13,6 +13,10 @@ To sort in ascending order, the field name is enough.
 
 To sort in descending order, append `_DESC` to the field name.
 
+::: tip
+Currently, there are only a few sort cases available. Please either open an issue or ask in our Discord server if you need a specific sort case.
+:::
+
 ## Query
 
 ```graphql

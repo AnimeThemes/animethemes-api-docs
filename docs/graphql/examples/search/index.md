@@ -8,6 +8,14 @@ title: Global Search
 
 The global search query returns a listing of resources that match a given search term.
 
+## Parameters
+
+| Name         | Type     | Description                    |
+| :----------: | :------: | :----------------------------- |
+| page         | Int!     | Index of the current page      |
+| first        | Int!     | Number of items per page       |
+| search       | String!  | The term used for the search   |
+
 ## Query Example
 
 ```graphql
@@ -65,20 +73,8 @@ query ($search: String!) {
 }
 ```
 
-## Authentication
-
-None
-
-## Parameters
-
-| Name         | Type     | Description                    |
-| :----------: | :------: | :----------------------------- |
-| page         | Int!     | Index of the current page      |
-| first        | Int!     | Number of items per page       |
-| search       | String!  | The term used for the search   |
-
-## Response
-
+::: details
+The query above will return the following JSON:
 ```json
 {
     "search": {
@@ -133,3 +129,4 @@ None
     }
 }
 ```
+:::

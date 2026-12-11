@@ -20,3 +20,7 @@ query {
     }
 }
 ```
+
+::: tip
+Currently, there are only a few filters available. Please either open an issue or ask in our Discord server if you need a specific filter.
+:::

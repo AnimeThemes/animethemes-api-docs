@@ -26,11 +26,11 @@ If neither argument is provided, the API will return an HTTP 200 response with a
 {
     "errors": [
         {
-            "message": "Validation",
+            "message": "Validation failed for id, link",
             "locations": [
                 {
                     "line": 2,
-                    "column": 2
+                    "column": 3
                 }
             ],
             "path": [
@@ -40,10 +40,10 @@ If neither argument is provided, the API will return an HTTP 200 response with a
                 "code": 422,
                 "validation": {
                     "id": [
-                        "The id field is required when link is not present."
+                        "Either 'id' or 'link' must be provided"
                     ],
                     "link": [
-                        "The link field is required when id is not present."
+                        "Either 'id' or 'link' must be provided"
                     ]
                 }
             }

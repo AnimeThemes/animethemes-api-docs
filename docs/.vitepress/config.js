@@ -543,6 +543,7 @@ export default {
                     text: 'Introduction',
                     collapsed: false,
                     items: [
+                        { text: 'Introduction', link: '/graphql/intro/' },
                         { text: 'Rate Limiting', link: '/graphql/intro/ratelimiting/' },
                     ]
                 },
@@ -554,8 +555,8 @@ export default {
                         { text: 'Pagination', link: '/graphql/guide/pagination/' },
                         { text: 'Filtering', link: '/graphql/guide/filtering/' },
                         { text: 'Sorting', link: '/graphql/guide/sorting/' },
+                        { text: 'Validation', link: '/graphql/guide/validation/' },
                         { text: 'Relationships', link: '/graphql/guide/relationships/' },
-                        { text: 'Validation', link: '/graphql/guide/validation' },
                     ],
                 },
                 {

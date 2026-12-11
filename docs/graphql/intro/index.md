@@ -10,6 +10,8 @@ AnimeThemes is a simple and consistent repository of anime opening and ending th
 
 The AnimeThemes API provides access to our repository resources for your development needs.
 
+The AnimeThemes GraphQL endpoint is `https://rs.animethemes.moe/graphql`.
+
 ## [GraphQL](/graphql/guide/getting-started/)
 
 The AnimeThemes API selectively implements the [**GraphQL Tool**](https://graphql.org).

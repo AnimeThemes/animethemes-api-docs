@@ -1,6 +1,5 @@
 ---
 title: Transparency
-next: false
 ---
 
 # Transparency

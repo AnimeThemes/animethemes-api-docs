@@ -1,6 +1,5 @@
 ---
 title: Frequently Asked Questions
-next: false
 ---
 
 # Frequently Asked Questions

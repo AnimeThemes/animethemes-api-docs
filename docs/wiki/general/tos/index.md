@@ -1,7 +1,6 @@
 ---
 title: Terms of Service
 lastUpdated: 2021-03-18
-next: false
 ---
 
 # Terms of Service

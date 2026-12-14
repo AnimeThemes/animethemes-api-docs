@@ -1,6 +1,5 @@
 ---
 title: Privacy Policy
-next: false
 ---
 
 # Privacy Policy

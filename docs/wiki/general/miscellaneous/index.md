@@ -1,6 +1,5 @@
 ---
 title: Miscellaneous
-next: false
 ---
 
 # Miscellaneous

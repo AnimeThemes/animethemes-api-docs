@@ -1,6 +1,5 @@
 ---
 title: Guidelines
-next: false
 ---
 
 # Guidelines

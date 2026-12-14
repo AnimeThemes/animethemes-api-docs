@@ -477,11 +477,14 @@ export default {
     titleTemplate: 'AnimeThemes API Documentation',
     description: 'AnimeThemes API Documentation',
     markdown: {
-        lineNumbers: true
+        lineNumbers: true,
     },
     themeConfig: {
         editLink: {
             pattern: 'https://github.com/AnimeThemes/animethemes-api-docs/edit/main/docs/:path'
+        },
+        outline: {
+            level: 'deep'
         },
         logo: {
             light: '/logo.svg',
@@ -524,11 +527,7 @@ export default {
                     },
                     {
                         text: 'GraphiQL',
-                        link: 'https://graphql.animethemes.moe/graphiql',
-                    },
-                    {
-                        text: 'Sandbox',
-                        link: 'https://graphql.animethemes.moe/sandbox',
+                        link: 'https://rs.animethemes.moe',
                     },
                 ]
             },
@@ -585,6 +584,90 @@ export default {
                         { text: 'Validation', link: '/intro/validation/' }
                     ]
                 },
+            ],
+            '/wiki/': [
+                {
+                    text: 'Wiki',
+                    link: '/wiki/',
+                    items: [
+                        {
+                            text: 'General',
+                            items: [
+                                { text: 'Guidelines', link: '/wiki/general/guidelines/' },
+                                { text: 'Terms of Service', link: '/wiki/general/tos/' },
+                                { text: 'Privacy Policy', link: '/wiki/general/privacy-policy/' },
+                                { text: 'Donate', link: '/wiki/general/donate/' },
+                                { text: 'Transparency', link: '/wiki/general/transparency/' },
+                                { text: 'FAQ', link: '/wiki/general/faq/' },
+                                { text: 'Miscellaneous', link: '/wiki/general/miscellaneous/' }
+                            ]
+                        },
+                        {
+                            text: 'Encoding',
+                            link: '/wiki/encoding/',
+                            items: [
+                                
+                                {
+                                    text: 'Scripts',
+                                    collapsed: true,
+                                    items: [
+                                        { text: 'Batch Encoder', link: '/wiki/encoding/scripts/batch-encoder/' },
+                                    ]
+                                },
+                                {
+                                    text: 'Helpful Resources',
+                                    collapsed: true,
+                                    items: [
+                                        { text: 'Common Start/End Positions', link: '/wiki/encoding/helpful-resources/common-positions/' },
+                                    ]
+                                },
+                                {
+                                    text: 'In-Depth Guide',
+                                    collapsed: true,
+                                    items: [
+                                        { text: 'An Introduction to FFmpeg', link: '/wiki/encoding/in-depth/ffmpeg/' },
+                                        { text: 'Setting Up an Encoding Environment', link: '/wiki/encoding/in-depth/setup/' },
+                                        { text: 'Things to do before encoding', link: '/wiki/encoding/in-depth/prereqs/' },
+                                        { text: 'Encoding Workflow', link: '/wiki/encoding/in-depth/workflow/' },
+                                        { text: 'Verification', link: '/wiki/encoding/in-depth/verification/' },
+                                    ]
+                                },
+                                {
+                                    text: 'FFmpeg Guides',
+                                    collapsed: true,
+                                    items: [
+                                        { text: 'Audio Normalization', link: '/wiki/encoding/guides/audio-normalization/' },
+                                        { text: 'Audio Filtering', link: '/wiki/encoding/guides/audio-filtering/' },
+                                        { text: 'Video Filtering', link: '/wiki/encoding/guides/video-filtering/' },
+                                        { text: 'Colorspace', link: '/wiki/encoding/guides/colorspace/' },
+                                        { text: 'Troubleshooting', link: '/wiki/encoding/guides/troubleshooting/' }
+                                    ]
+                                },
+                            ]
+                        },
+                        {
+                            text: 'Submissions',
+                            items: [
+                                { text: 'Anime', link: '/wiki/submissions/anime/' },
+                                { text: 'Artists', link: '/wiki/submissions/artists/' },
+                                { text: 'Themes', link: '/wiki/submissions/themes/' },
+                                { text: 'Series', link: '/wiki/submissions/series/' },
+                                { text: 'Images', link: '/wiki/submissions/images/' },
+                                { text: 'Studios', link: '/wiki/submissions/studios/' },
+                                { text: 'Resources', link: '/wiki/submissions/resources/' },
+                                { text: 'Song Staff', link: '/wiki/submissions/song-staff/' },
+                                { text: 'Title formatting', link: '/wiki/submissions/title-formatting/' },
+                            ]
+                        },
+                        {
+                            text: 'Moderation',
+                            items: [
+                                { text: 'Seasonal Verification', link: '/wiki/moderation/seasonal-verification/' },
+                                { text: 'New Releases', link: '/wiki/moderation/new-releases/' }
+                            ]
+                        }
+                    ]
+                }
             ],
             '/reference': referenceSidebarItems,
             '/admin/': referenceSidebarItems,

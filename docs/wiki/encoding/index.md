@@ -22,7 +22,7 @@ FFmpeg is a project in active development with semi-regular releases. The same i
 
 To achieve consistency, we want videos in our repository to be of the same format. The WebM format targets use in HTML5 video and audio elements. Because we deliver our content this way, the WebM format is suitable for our needs.
 
-**Files must adhere to our [size restrictions](/wiki/encoding/in-depth/verification).**
+**Files must adhere to our [size restrictions](/wiki/encoding/in-depth/verification/).**
 
 We want to maximize quality within a reasonable file size range so that our videos remain easy to stream from our host.
 
@@ -44,7 +44,7 @@ The WebM format supports VP8 and VP9 video formats. VP9 is the successor to VP8 
 
 Pixel format is the format in which color data is encoded and organized into specific layouts of pixels. YUV420p is a common format that compresses well and is widely compatible. [Other pixel formats may not render correctly in playback](https://pub-92474f7785774e91a790e086dfa6b2ef.r2.dev/document/eYXPUOY5KjnQIDCpJw0AP8jbRK6h1NUMEePRzpgi.png). By default, FFmpeg selects the same pixel format as the input, so we need to tell FFmpeg explicitly to convert from the source if needed.
 
-**Videos must identify [colorspace](/wiki/encoding/guides/colorspace).**
+**Videos must identify [colorspace](/wiki/encoding/guides/colorspace/).**
 
 Colorspace describes how an array of pixel values should be displayed on the screen. It provides information like how pixel values are stored within a file, and what the range and meaning of those values are. If unspecified, media players may guess the colorspace of the file incorrectly and display the wrong colors. Because FFmpeg will leave colorspace unspecified if our source is unspecified, we need to tell FFmpeg explicitly to specify the colorspace of our video.
 
@@ -58,7 +58,7 @@ We want to preserve the framerate of the source file. Unless we are experiencing
 
 The WebM format supports Vorbis and Opus audio formats. Opus compresses more efficiently and results in better quality than Vorbis, so we want to use this format.
 
-**Audio must be [normalized](/wiki/encoding/guides/audio-normalization) as described by the [AES Streaming Loudness Recommendation](http://www.aes.org/technical/documents/AESTD1004_1_15_10.pdf).**
+**Audio must be [normalized](/wiki/encoding/guides/audio-normalization/) as described by the [AES Streaming Loudness Recommendation](http://www.aes.org/technical/documents/AESTD1004_1_15_10.pdf).**
 
 Because we source videos from a variety of groups who process audio differently, we need to enforce uniform levels of perceived loudness and volume control in our audio. This will produce a better listening experience across multiple videos in sequence.
 
@@ -83,5 +83,5 @@ Video will be verified by the moderation team. Following the requirements does n
 :::
 
 ::: tip
-Consider using our [Batch Encoder](/wiki/encoding/scripts/batch-encoder) script to test submissions against the requirements.
+Consider using our [Batch Encoder](/wiki/encoding/scripts/batch-encoder/) script to test submissions against the requirements.
 :::

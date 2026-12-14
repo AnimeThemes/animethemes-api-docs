@@ -1,6 +1,5 @@
 ---
 title: Donate
-next: false
 ---
 
 # Donate

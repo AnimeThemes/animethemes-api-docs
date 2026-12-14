@@ -4,3 +4,8 @@
     --vp-c-brand-3: #1e4e4a;
     --vp-c-brand-soft: rgba(64, 184, 166, 0.16);
 }
+
+.task-list-item input[type='checkbox'] {
+  pointer-events: auto;
+  cursor: pointer;
+}

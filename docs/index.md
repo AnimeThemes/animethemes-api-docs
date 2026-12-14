@@ -17,8 +17,8 @@ hero:
           text: GraphiQL
           link: https://rs.animethemes.moe
         - theme: alt
-          text: Get Started with JSON:API
-          link: /intro
+          text: Wiki
+          link: /wiki
 features:
   - icon: 🧠
     title: Advanced Querying
@@ -35,4 +35,9 @@ features:
     details: Find resources based on their mappings to sites like MyAnimeList or AniList
     link: /graphql/examples/filter-by-external-site
     linkText: GraphQL Example
+  - icon: 🗃
+    title: Wiki
+    details: Dive into the Wiki to learn more about AnimeThemes and how to contribute to the site
+    link: /wiki
+    linkText: Wiki
 ---

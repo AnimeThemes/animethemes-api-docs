@@ -11,7 +11,7 @@ next: false
 
 ### How can I contribute?
 
-Check out our [encoding guides](/wiki/encoding#guides) on how to make WebMs that meet our standards and to our various encoding effort listings.
+Check out our encoding guides on how to make WebMs that meet our standards and to our various encoding effort listings.
 
 Contact the moderation team on our [Discord server](https://discordapp.com/invite/m9zbVyQ) if you would like to join our wiki contributor team.
 

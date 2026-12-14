@@ -89,7 +89,7 @@ Use the image without cropping or stretching. Without logos or watermarks if pos
 
 ## Resources
 
-Attach any relevant external resources following the [external resources guidelines](/wiki/submissions/external-resources). We do require to attach the following sites for Anime:
+Attach any relevant external resources following the [external resources guidelines](/wiki/submissions/resources). We do require to attach the following sites for Anime:
 
 * aniDB
 * AniList
@@ -101,10 +101,6 @@ Attach any relevant external resources following the [external resources guideli
 ## Studios
 
 Add the anime's studios following the [studio guidelines](/wiki/submissions/studios).
-
-## [Workflow](/wiki/guidelines/workflow)
-
-Here are some tips and ways to optimize the content contribution workflow.
 
 ## Helpful Softwares
 

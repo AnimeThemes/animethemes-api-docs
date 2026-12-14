@@ -28,4 +28,4 @@ Attach the studio's logo following the [image guidelines](/wiki/submissions/imag
 
 ## Resources
 
-Attach any relevant external resources following the [external resources guidelines](/wiki/submissions/external-resources).
+Attach any relevant external resources following the [external resources guidelines](/wiki/submissions/resources).

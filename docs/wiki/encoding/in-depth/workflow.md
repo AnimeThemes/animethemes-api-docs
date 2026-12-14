@@ -38,7 +38,7 @@ The structure of our first command looks like this:
 ffmpeg -ss hh:mm:ss.SSS -to hh:mm:ss.SSS -i "input.something" -af "loudnorm=I=-16:LRA=20:TP=-1:dual_mono=true:linear=true:print_format=json" -f null /dev/null
 ```
 
-**-ss hh:mm:ss.SSS -to hh:mm:ss.SSS** represents our seeking options where `-ss` is our start position and `-to` is our end position. In the [previous guide](/wiki/encoding/prereqs#arguments) we detail our method for getting accurate positions for our encode, so by now we should have them handy.
+**-ss hh:mm:ss.SSS -to hh:mm:ss.SSS** represents our seeking options where `-ss` is our start position and `-to` is our end position. In the [previous guide](/wiki/encoding/in-depth/prereqs#arguments) we detail our method for getting accurate positions for our encode, so by now we should have them handy.
 
 When our seeking options are input options, `ffmpeg` will use input seeking, where the input is parsed using keyframe positions. The file streams are not parsed prior to our starting position.
 
@@ -298,7 +298,7 @@ Our arguments for the mode that targets average perceptual quality are:
 
 **colorspace arguments**
 
-In the [previous guide](/wiki/encoding/prereqs#arguments) we detail our method for determining the colorspace characteristics from our source file, so by now we should have them handy.
+In the [previous guide](/wiki/encoding/in-depth/prereqs#arguments) we detail our method for determining the colorspace characteristics from our source file, so by now we should have them handy.
 
 **-c:a** - Audio codec. Alias for `-codec:a` and `-acodec`. The WebM file format allows for the use of the Vorbis and Opus audio formats. These argument values are `libvorbis` and `libopus`, respectively, and correspond to the codec name.
 

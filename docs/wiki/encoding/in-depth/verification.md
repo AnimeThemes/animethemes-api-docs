@@ -28,7 +28,7 @@ At the time of writing, **5.1** is the latest version of FFmpeg and the version 
 
 "Format" in the General Section should be "WebM".
 
-**Files must adhere to our [size restrictions](/wiki/guidelines#maintain-a-balance-between-video-quality-and-file-size)**
+**Files must adhere to our size restriction**
 
 The fields "File size", "Duration" and "Overall bit rate" in the General Section should follow these limits:
 
@@ -56,7 +56,7 @@ Ensure that there does not exist a "Menu" section after the "Audio" section.
 
 MediaInfo does not include this property. We will verify this property in the next step.
 
-**Videos must identify [colorspace](/wiki/encoding/colorspace)**
+**Videos must identify [colorspace](/wiki/encoding/guides/colorspace)**
 
 "Color primaries", "Transfer characteristics" and "Matrix coefficients" properties in the Video Section should be set to one of the following
 
@@ -76,7 +76,7 @@ If these properties do not appear, the colorspace has not been set.
 
 "Format" in the Audio Section should be "Opus" and "Codec ID" in the Audio Section should be "A_OPUS".
 
-**Audio must be [normalized](/wiki/encoding/audio_normalization) as described by the [AES Streaming Loudness Recommendation](http://www.aes.org/technical/documents/AESTD1004_1_15_10.pdf)**
+**Audio must be [normalized](/wiki/encoding/guides/audio-normalization) as described by the [AES Streaming Loudness Recommendation](http://www.aes.org/technical/documents/AESTD1004_1_15_10.pdf)**
 
 This isn't a file property and won't be included in MediaInfo. We will verify audio normalization in the next step.
 
@@ -96,7 +96,7 @@ MediaInfo does not include bit rate for each track. We will verify audio bitrate
 
 "Channel layout" in the Audio Section should be "2 channels".
 
-## Step 2: Execute compliance tests against WebM(s) with the [WebM Verifier](/wiki/encoding/utilities#animethemes-webm-verifier)
+## Step 2: Execute compliance tests against WebM(s) with the [Batch Encoder](/wiki/encoding/scripts/batch-encoder)
 
 In our terminal, execute `test_webm` or `test_webm.py`, depending on our python installation, to verify all WebM(s) in the current directory.
 
@@ -169,4 +169,4 @@ Don't shy away from following up with the moderation team, or our encoding commu
 
 ## Conclusion
 
-We have evaluated our encoded WebMs and will either proceed to submit them according to the [guidelines](/wiki/guidelines) or will make additional attempts to better the quality.
+We have evaluated our encoded WebMs and will either proceed to submit them according to the guidelines or will make additional attempts to better the quality.

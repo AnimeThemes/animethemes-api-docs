@@ -46,4 +46,4 @@ If a new theme or variant has been found, we should create a card in the Ready f
 
 ## Data Entry
 
-Follow the [Content Contribution](/wiki/database/contribution) guide.
+Follow the [Content Contribution](/wiki/submissions/anime) guide.

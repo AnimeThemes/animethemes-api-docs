@@ -48,14 +48,14 @@ There are two cases of song staff:
 When a song is credited as a single artist. Look at this example where TRUE is credited.
 ![](https://pub-92474f7785774e91a790e086dfa6b2ef.r2.dev/document/bOGp3CrAXTHjp0VTapF90EO8zniLIA8vtS198Wdx.png)
 
-[Ave Mujica](/artist/ave_mujica) is a band, but it doesn't have any members credited.
+[Ave Mujica](https://animethemes.moe/artist/ave_mujica) is a band, but it doesn't have any members credited.
 ![](https://pub-92474f7785774e91a790e086dfa6b2ef.r2.dev/document/LWZPDEqZts6UdHmrVmjNVzGz5hQ1gVB6mE1yIfs6.png)
 
 ### Groups with credited members
 
-In general, members are part of a group for a given song. For example, [Liella](/artist/liella) has new members every season, so it would be weird if a 3rd season member was attached to a song of the 1st season.
+In general, members are part of a group for a given song. For example, [Liella](https://animethemes.moe/artist/liella) has new members every season, so it would be weird if a 3rd season member was attached to a song of the 1st season.
 ![](https://pub-92474f7785774e91a790e086dfa6b2ef.r2.dev/document/9XHKHG02PqSU8K7pmHNPGdbTECZihF5w9NMMUe0i.png)
 
 ::: warning
-Song Members and Group Members are a different thing. While [Ave Mujica](/artist/ave_mujica) doesn't have any song members, it can have members attached. Same goes for [YOASOBI](/artist/yoasobi).
+Song Members and Group Members are a different thing. While [Ave Mujica](https://animethemes.moe/artist/ave_mujica) doesn't have any song members, it can have members attached. Same goes for [YOASOBI](https://animethemes.moe/artist/yoasobi).
 :::

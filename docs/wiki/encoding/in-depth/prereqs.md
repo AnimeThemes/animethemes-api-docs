@@ -64,7 +64,7 @@ Programs like [MediaInfo](https://mediaarea.net/en/MediaInfo/Download) & tools l
 
 Check the file format. Is the format outdated? Avoid Windows Media Video, AVI, MPEG-1, MPEG-2.
 
-Check the overall bitrate. Is the bitrate far below our [file size restrictions](/wiki/guidelines#maintain-a-balance-between-video-quality-and-file-size)? This may be undesirable if the file is already compressed and degraded in quality. 
+Check the overall bitrate. Is the bitrate far below our [file size restrictions](/wiki/encoding/in-depth/verification)? This may be undesirable if the file is already compressed and degraded in quality. 
 
 Check if the file has an Encoded date entry. Is the encode date relatively recent, or is the encode date more than 10 years ago?
 
@@ -88,7 +88,7 @@ At this point we should determine certain arguments we may need for the encoding
 
 First, we should determine the start and end positions of our encode. [MPC-HC](https://mpc-hc.org/) or [MPC-BE](https://sourceforge.net/projects/mpcbe/) are recommended to get the most accurate positions. We can do this by opening the file in the player, using the ctrl + g shortcut, and modifying the timestamp value in the Go To Dialog that appears. Using this method, we can get the exact position of the start and end frames.
 
-If we are working with an extra, we may want to refer to our [Common Start/End Positions](/wiki/encoding/common_positions) spreadsheet as we prefer the padding in these videos to be cut out.
+If we are working with an extra, we may want to refer to our [Common Start/End Positions](/wiki/encoding/helpful-resources/common-positions) spreadsheet as we prefer the padding in these videos to be cut out.
 
 **Audio filters**
 
@@ -96,25 +96,25 @@ Check for stray noise at the start position of our encode before the song starts
 
 Check the end position of our encode. Does the audio cut out abruptly or fade into environmental noise. We may want to use a fade-out audio filter for our encode if we do.
 
-Please refer to the [Audio Filtering](/wiki/encoding/audio_filtering) guide for recommendations. Especially when producing an encode from an episode rather than an extra, applying this filter defensively will reduce the chance of introducing stray noise to the start or end of our encode.
+Please refer to the [Audio Filtering](/wiki/encoding/guides/audio-filtering) guide for recommendations. Especially when producing an encode from an episode rather than an extra, applying this filter defensively will reduce the chance of introducing stray noise to the start or end of our encode.
 
 **Colorspace**
 
-Because we have an encoding standard that colorspace data must be tagged, we need to identify the characteristics of our source file. In some cases our source file will be tagged in which case we can generally copy them. We can verify if our source tags these characteristics with [MediaInfo](/wiki/encoding/verification#step_1.3A_inspect_file_properties_with_mediainfo).
+Because we have an encoding standard that colorspace data must be tagged, we need to identify the characteristics of our source file. In some cases our source file will be tagged in which case we can generally copy them. We can verify if our source tags these characteristics with [MediaInfo](/wiki/encoding/in-depth/verification#step_1.3A_inspect_file_properties_with_mediainfo).
 
 If our source is not tagged, we can first fall back to contextual data. Is the source marked as R1/R2J DVD? Our source likely uses the NTSC standard. Is our source another DVD region? It is likely PAL. Is our source HD? We can likely use bt709.
 
 Our final fallback is resolution. If our source is 480p, it is likely NTSC. If our source is 576p, it is likely PAL. If our source is 720p or 1080p, it is likely bt709.
 
-If we are unsure and have no contextual data, we can iterate over each set of arguments in separate commands and verify which characteristics produce the best result. The common set of colorspace arguments can be found [here](/wiki/encoding/colorspace).
+If we are unsure and have no contextual data, we can iterate over each set of arguments in separate commands and verify which characteristics produce the best result. The common set of colorspace arguments can be found [here](/wiki/encoding/guides/colorspace).
 
 **Scaling**
 
-Sometimes we may want to downscale the source video. For example, we may use a 1080p source for a new broadcast depending on the platform, but we want our broadcast encodes to be 720p in the general case. We may need to use the [scale](/wiki/encoding/video_filtering#scale) video filter in this case.
+Sometimes we may want to downscale the source video. For example, we may use a 1080p source for a new broadcast depending on the platform, but we want our broadcast encodes to be 720p in the general case. We may need to use the [scale](/wiki/encoding/guides/video-filtering#scale) video filter in this case.
 
 **De-interlacing**
 
-If our source is interlaced, we will need to use the [yadif](/wiki/encoding/video_filtering#yadif) video filter to deinterlace.
+If our source is interlaced, we will need to use the [yadif](/wiki/encoding/guides/video-filtering#yadif) video filter to deinterlace.
 
 **Decimating**
 
@@ -122,11 +122,11 @@ If our source is telecined, we will need to use the `fieldmatch` and `decimate` 
 
 **Cropping**
 
-If our source needs to be cropped, we will need to use the [crop](/wiki/encoding/video_filtering#crop) video filter.
+If our source needs to be cropped, we will need to use the [crop](/wiki/encoding/guides/video-filtering#crop) video filter.
 
 **Subtitles**
 
-If we are adding subtitles to our encode, we will need to use the [subtitles](/wiki/encoding/video_filtering#subtitles) filter.
+If we are adding subtitles to our encode, we will need to use the [subtitles](/wiki/encoding/guides/video-filtering#subtitles) filter.
 
 ## Environment
 

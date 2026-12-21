@@ -6,15 +6,11 @@ title: Images
 
 ---
 
-On the image section, click on *Upload and Attach*, two fields will be shown. You can find images on MAL, Anilist, AniDB, or Google. You can also reverse image search the image to find higher quality images.
+On the image tab, click on *Choose Image*. You can find images on MAL, Anilist, AniDB, or Google. You can also reverse image search the image to find higher quality images.
 
-## Large
+* An image must be at least 400x600px or 720x1080px as long as the aspect ratio is close to 2:3.
 
-At least 400x600px or 720x1080px as long as the aspect ratio is 2:3.
-
-## Small
-
-Must be 100x150px in `.avif` format. Pasting the large cover here will automatically generate the small image with the required dimensions and format.
+* An image must be in `.jpg`, `.png`, `.webp` or `.avif` format.
 
 ::: tip
 Using a [resizer](https://www.imgonline.com.ua/eng/resize-image.php) works to create a small image. Be sure to keep the dimensions proportional.

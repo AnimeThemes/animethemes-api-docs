@@ -6,7 +6,9 @@ title: Studios
 
 ---
 
-To add a *Studio*  you only need to click on *Attach Studio* (*Anime* section), then type in the studio in the Text box. Click the correct studio that pops down; it can be searched by name or ID. If it doesn’t exist, you can create the *Studio* in the *Studio* section on the left under *Resources* and *Wiki* You can also attach *Anime* or *External Resources* at the *Studio* page.
+::: warning
+Only moderators can edit existing studios.
+:::
 
 Studios are usually labeled as Animation Work.
 

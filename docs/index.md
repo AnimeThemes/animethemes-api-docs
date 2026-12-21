@@ -36,8 +36,8 @@ features:
     link: /graphql/examples/filter-by-external-site
     linkText: GraphQL Example
   - icon: 🗃
-    title: Wiki
+    title: Submissions
     details: Dive into the Wiki to learn more about AnimeThemes and how to contribute to the site
-    link: /wiki
-    linkText: Wiki
+    link: /wiki/submissions
+    linkText: Submissions
 ---

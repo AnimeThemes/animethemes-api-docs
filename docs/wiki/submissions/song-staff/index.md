@@ -22,13 +22,13 @@ The role in which the artist performed the song. For example, "Performance".
 
 Follow the [Song Staff Spreadsheet](https://docs.google.com/spreadsheets/d/1HkW1LxkBf_DTrysOW8lQufICVjY-OmwA/edit?gid=1138413949) to fill them.
 
-### As
-
-Used alongside the Artist name if the staff is made as a character.
-
 ### Alias
 
 Used in place of the Artist name if the staff is using an alias.
+
+### As
+
+Used alongside the Artist name if the staff is made as a character.
 
 ## Cases
 

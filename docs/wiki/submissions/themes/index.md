@@ -6,7 +6,7 @@ title: Themes
 
 ---
 
-To add a *Theme* you need to click on *Create Theme* (*Anime* section), then input the requested information.
+To add a *Theme* you need to click on *Add Theme*, then input the requested information.
 
 Themes are differentiated by the name of the song, song staff or different groups. While different entries have visual changes or different audio.
 
@@ -23,6 +23,10 @@ Is this an OP or an ED or an Insert Song? Themes playing at the start are consid
 ### Sequence
 
 Numeric ordering of theme. If only one theme of this type exists for the show, this can be left blank.
+
+### Slug
+
+The slug is the URL-friendly version of the theme name. This field is automatically generated from the theme name.
 
 ### Group
 
@@ -69,7 +73,45 @@ Any additional information not included in other fields that may be useful. An e
 
 ## Videos
 
-Last step is to link a *Video* to this *Entry*. Just click on *Attach Video*, search by filename and confirm. You may have to edit the *Video* details if they are not accurate.
+::: warning
+Managing videos, scripts and audios are limited to Administrators and Encoders.
+:::
+
+Last step is to upload a *Video* to this *Entry*. Just click on the video icon in the top right and follow the prompts.
 
 * Priority to videos without overlay or as little as possible.
 * We avoid RC versions when possible.
+
+### Overlap
+
+The degree to which the sequence and episode content overlap. None: No overlap. Transition: partial overlap. Over: full overlap.
+
+### Source
+
+Where did this video come from?
+
+### NC
+
+Set if this video is creditless.
+
+### Subbed
+
+Set if this video has subtitles of dialogue.
+
+### Lyrics
+
+Set if this video is an uncensored version of a censored sequence.
+
+### Audio
+
+* Create audio: Determines whether audio should be extracted.
+
+* Derive source video from other entries: If checked, use the source Video to backfill Audio. If No, use this Video to backfill Audio. Yes should be used in most cases. No is useful for outlier videos where we may want an additional Audio to represent the song like a second verse or an SFX version.
+
+* Overwrite existing audio: If checked, the Audio will be extracted from the Video even if the Audio already exists. If No, the Audio will only be extracted from the Video if the Audio doesn't exist. No should be used in most cases. It is useful if we are replacing Audio for a Video.
+
+* Replace related audio: If checked, the engine will search a related audio to move and replace the content. Yes should be used only when uploading a BD version of an uploaded WEB version, so the extracted audio will use the same model.
+
+### Script
+
+The encoding commands used to create the video.

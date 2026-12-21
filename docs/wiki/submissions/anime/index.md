@@ -4,16 +4,16 @@ title: Anime
 
 # Anime
 
-First of all to add an anime, we need to add an entry in the *Anime* section. To do so click on *Anime* under the *Content* tab on the left, then click on *Create Anime* on the right.
+First of all to add an anime, we need to access the [Anime form](https://animethemes.moe/anime/new).
 
-You can now open the anime’s page in the *Anime* section. Here you can see a list of boxes, which contain the following information:
+Here you can see a list of tabs, which contain the following information:
 
-- [ ] [Synonyms](#synonyms)
-- [ ] [Series](/wiki/submissions/series/)
-- [ ] [Studios](/wiki/submissions/studios/)
-- [ ] [External Resources](/wiki/submissions/resources/)
-- [ ] [Images](/wiki/submissions/images/)
+- [ ] [General](#general)
+- [ ] [Images](#images)
 - [ ] [Themes](/wiki/submissions/themes/)
+- [ ] [External Resources](#resources)
+- [ ] [Series](#series)
+- [ ] [Studios](#studios)
 
 ## General
 
@@ -29,6 +29,21 @@ Used as the URL Slug / Model Route Key. By default, this should be the Name lowe
 
 ::: warning Exception
 If there is already an anime with the same slug, append the year in which the anime has been released. Ex: "pokemon_2023".
+:::
+
+### Season Year
+
+The season and year assigned to an anime based on its release date. Each year is divided into four seasons, each consisting of exactly three months.
+
+| Season | Date Range |
+| :--- | :--- |
+| Winter | January - March |
+| Spring | April - June |
+| Summer | July - September |
+| Fall | October - December |
+
+::: warning Exception
+If a seasonal anime premieres at the very end of a season, it is classified under the following season instead.
 :::
 
 ### Format
@@ -48,34 +63,13 @@ We generally follow AniList's or MAL's classification.
 If an anime is initially released online and receives a TV broadcast shortly afterward, we classify it as TV.
 :::
 
-### Season Year
-
-The season and year assigned to an anime based on its release date. Each year is divided into four seasons, each consisting of exactly three months.
-
-| Season | Date Range |
-| :--- | :--- |
-| Winter | January - March |
-| Spring | April - June |
-| Summer | July - September |
-| Fall | October - December |
-
-::: warning Exception
-If a seasonal anime premieres at the very end of a season, it is classified under the following season instead.
-:::
-
 ### Synopsis
 
 The brief description of the Anime.
 
-## Synonyms
+### Synonyms
 
-Adding a *Synonym* is fairly simple. You only need to click on *Create Synonym* (in the *Anime* section), then type in the synonym in the Text box and its language. This feature is meant for alternative titles, licensed titles, common abbreviations and/or shortenings. Official native/english are added directly to the anime title. Synonyms can be found on either MAL or AniDB.
-
-## Series
-
-The series the anime belongs to. An anime can belong to multiple series.
-
-Follow the [series guidelines](/wiki/submissions/series/) to add a series.
+Adding a *Synonym* is fairly simple. You only need to click on *Add Synonym* (in the *General* tab), then type in the synonym in the Text box and its language. This feature is meant for alternative titles, licensed titles, common abbreviations and/or shortenings. Official native/english are added directly to the anime title. Synonyms can be found on either MAL or AniDB.
 
 ## Images
 
@@ -94,6 +88,12 @@ Attach any relevant external resources following the [external resources guideli
 * Official Website
 * X
 
+## Series
+
+The series the anime belongs to. An anime can belong to multiple series.
+
+Follow the [series guidelines](/wiki/submissions/series/) to add a series.
+
 ## Studios
 
 Add the anime's studios following the [studio guidelines](/wiki/submissions/studios/).
@@ -101,7 +101,3 @@ Add the anime's studios following the [studio guidelines](/wiki/submissions/stud
 ## Helpful Softwares
 
 * [GridPlayer](https://github.com/vzhd1701/gridplayer) is a free, open source, and cross-platform video player that allows viewing multiple (2 or more) video files at once. This tool is particularly useful to compare similar versions of themes that differ in small details.
-
-::: tip
-For *Anime*, attaching an AniList external resource will be used to backfill stuff, like other external resources, images, and studio.
-:::

@@ -647,6 +647,7 @@ export default {
                         },
                         {
                             text: 'Submissions',
+                            link: '/wiki/submissions/',
                             items: [
                                 { text: 'Anime', link: '/wiki/submissions/anime/' },
                                 { text: 'Artists', link: '/wiki/submissions/artists/' },

@@ -19,11 +19,6 @@ Moderators have the right to reject changes and/or your submission if the provid
 AnimeThemes team is a group of volunteers who contribute to the site in their spare time.
 :::
 
-::: details Can I edit my submission?
-Due to the complexity of the submissions feature, we have decided not to add support for editing submissions at this time.
-If something seems wrong, the moderator will catch it and review it.
-:::
-
 ::: details Where can I submit a video?
 Video uploads are limited to Administrators and Encoders. You need to create a submission for the entries
 and upload the video in our Discord server.

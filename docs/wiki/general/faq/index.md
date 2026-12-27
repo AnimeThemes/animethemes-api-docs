@@ -20,10 +20,6 @@ Join us in our development effort discussions in the development channel of our 
 
 While completely optional, we are very thankful for any financial help we receive through our [Patreon](https://www.patreon.com/AnimeThemes) campaign. We have several tiers to choose from and there are also some benefits you can gain. Feel free to check it out.
 
-### Can I use AnimeThemes.moe for my own project?
-
-You cannot use AnimeThemes.moe for a competitive or commercial service without approval from the moderation team. The moderation team reserves the right to deny or rescind permission for your project at any time. The moderation team will not be providing you support or making special accommodations to aid in your development effort. Additionally, this platform is not the place to discuss your development effort. Please message the moderation team if you have any concerns about the standing of your project.
-
 ### Why doesn't AnimeThemes.moe have X feature?
 
 AnimeThemes.moe was made for long-term file storage when drophosts were dying left and right. While the intent of our original development effort was singular, we are now actively working on making the site more feature-rich. Discussions pertaining to forward development can be found in the Feature Development category. You are more than welcome to contribute as we are always in need of help.
@@ -59,11 +55,3 @@ This is our torrent file that contains a snapshot of our repository of anime ope
 ### What is the AnimeThemes.moe OP/ED Collection Full Backup for?
 
 AnimeThemes.moe is a file host for streaming anime openings and endings. Our intention is to share our repository with the wider anime community. The AnimeThemes.moe OP/ED Collection Full Backup exists to fulfill this goal in cases where AnimeThemes.moe may not be an optimal solution.
-
-**Usage Guidelines:**
-
-* If you want to stream or share anime openings and endings with others, please use AnimeThemes.moe.
-* If you want to download a handful of anime openings or endings for personal archival or any other reason, please use AnimeThemes.moe.
-* If you want to mass download hundreds of anime openings or endings, please use the AnimeThemes.moe OP/ED Collection Full Backup.
-* If you are maintaining a non-commercial, non-competing project that requires a copy of our repository, please use the AnimeThemes.moe OP/ED Collection Full Backup.
-* If you are using AnimeThemes.moe in cases where we ask you to use the AnimeThemes.moe OP/ED Collection Full Backup, expect punitive action.

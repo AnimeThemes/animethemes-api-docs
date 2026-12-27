@@ -15,6 +15,10 @@ Here you can see a list of tabs, which contain the following information:
 - [ ] [Series](#series)
 - [ ] [Studios](#studios)
 
+## Criteria
+
+To be added to AnimeThemes, an anime must be listed on either MyAnimeList or AniList.
+
 ## General
 
 ### Titles

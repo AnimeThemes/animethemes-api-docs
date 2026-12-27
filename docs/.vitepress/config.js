@@ -543,6 +543,7 @@ export default {
                     collapsed: false,
                     items: [
                         { text: 'Introduction', link: '/graphql/intro/' },
+                        { text: 'API Guidelines', link: '/graphql/intro/guidelines/' },
                         { text: 'Rate Limiting', link: '/graphql/intro/ratelimiting/' },
                     ]
                 },

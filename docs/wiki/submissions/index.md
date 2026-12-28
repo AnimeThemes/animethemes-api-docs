@@ -8,10 +8,15 @@ Regular users can create submissions to add or edit an anime and its related ent
 
 Please follow the [**submission guidelines**](/wiki/submissions/anime/).
 
+## Criteria
+
+To be added to AnimeThemes, an anime must be listed on either MyAnimeList or AniList.
+
 ## Sources
 
-Append every relevant sources to support your submission.
-Moderators have the right to reject changes and/or your submission if the provided sources are insufficient or inaccurate.
+Include all relevant sources to support your submission. Only official sources can be used to substantiate your changes, such as official websites, screenshots of credits, and official X accounts. However, supplementary sources such as MyAnimeList, AniList, AniDB, and KeyFrame Staff List may also be included.
+
+Moderators reserve the right to reject individual changes or your entire submission if the provided sources are insufficient, inaccurate, or unofficial.
 
 ## Common Questions
 

@@ -15,7 +15,7 @@ hero:
           link: /graphql/intro/
         - theme: alt
           text: GraphiQL
-          link: https://rs.animethemes.moe
+          link: https://graphql.animethemes.moe/graphiql
         - theme: alt
           text: Wiki
           link: /wiki

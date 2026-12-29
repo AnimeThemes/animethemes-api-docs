@@ -527,7 +527,7 @@ export default {
                     },
                     {
                         text: 'GraphiQL',
-                        link: 'https://rs.animethemes.moe',
+                        link: 'https://graphql.animethemes.moe/graphiql',
                     },
                 ]
             },

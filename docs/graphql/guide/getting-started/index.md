@@ -21,7 +21,7 @@ The AnimeThemes API needs `Content-Type: application/json` and `User-Agent` head
 curl -X POST
     -H "Content-Type: application/json"
     -d "{\"query\": \"{ animeConnection { nodes { title { romaji } } } }\"}"
-    https://rs.animethemes.moe/graphql
+    https://graphql.animethemes.moe
 ```
 
 ## Document Structure

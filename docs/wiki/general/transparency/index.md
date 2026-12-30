@@ -94,10 +94,45 @@ Currently, our monthly expenses are:
 | September 2025 | $154.92  | Patreon income                                   |
 |                | $-82.86  | Monthly costs for our hosting provider           |
 |                | $-8.27   | Monthly costs for our password manager           |
-|                | $-43.85  | Extra bandwidth for our server                   |
 | October 2025   | $154.53  | Patreon income                                   |
 |                | $-82.86  | Monthly costs for our hosting provider           |
 |                | $-8.27   | Monthly costs for our password manager           |
 | November 2025  | $152.10  | Patreon income                                   |
 |                | $-82.86  | Monthly costs for our hosting provider           |
 |                | $-8.27   | Monthly costs for our password manager           |
+| December 2025  | $152.52  | Patreon income                                   |
+|                | $-82.86  | Monthly costs for our hosting provider           |
+|                | $-8.27   | Monthly costs for our password manager           |
+| January 2026   | $150.19  | Patreon income                                   |
+|                | $-82.86  | Monthly costs for our hosting provider           |
+|                | $-8.27   | Monthly costs for our password manager           |
+| February 2026  | $150.61  | Patreon income                                   |
+|                | $-82.86  | Monthly costs for our hosting provider           |
+|                | $-8.27   | Monthly costs for our password manager           |
+| March 2026     | $149.59  | Patreon income                                   |
+|                | $-82.86  | Monthly costs for our hosting provider           |
+|                | $-8.27   | Monthly costs for our password manager           |
+| April 2026     | $161.01  | Patreon income                                   |
+|                | $-82.86  | Monthly costs for our hosting provider           |
+|                | $-9.51   | Monthly costs for our password manager           |
+| May 2026       | $154.42  | Patreon income                                   |
+|                | $-82.86  | Monthly costs for our hosting provider           |
+|                | $-9.51   | Monthly costs for our password manager           |
+| June 2026      | $149.69  | Patreon income                                   |
+|                | $-82.86  | Monthly costs for our hosting provider           |
+|                | $-9.51   | Monthly costs for our password manager           |
+| July 2026      | $155.85  | Patreon income                                   |
+|                | $-82.86  | Monthly costs for our hosting provider           |
+|                | $-9.51   | Monthly costs for our password manager           |
+| August 2026    | $152.17  | Patreon income                                   |
+|                | $-82.86  | Monthly costs for our hosting provider           |
+|                | $-9.51   | Monthly costs for our password manager           |
+| September 2026 | $153.48  | Patreon income                                   |
+|                | $-82.86  | Monthly costs for our hosting provider           |
+|                | $-89.51   | Monthly costs for our password manager           |
+| October 2026   | $152.74  | Patreon income                                   |
+|                | $-82.86  | Monthly costs for our hosting provider           |
+|                | $-9.51   | Monthly costs for our password manager           |
+| November 2026  | $152.10  | Patreon income                                   |
+|                | $-82.86  | Monthly costs for our hosting provider           |
+|                | $-9.51   | Monthly costs for our password manager           |
